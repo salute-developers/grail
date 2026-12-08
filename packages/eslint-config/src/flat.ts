@@ -9,8 +9,6 @@ import pluginNext from "@next/eslint-plugin-next";
 // @ts-expect-error -- does not have types
 import reactPerfPlugin from "eslint-plugin-react-perf";
 // @ts-expect-error -- does not have types
-import reactCompiler from "eslint-plugin-react-compiler";
-// @ts-expect-error -- does not have types
 import jsxA11y from "eslint-plugin-jsx-a11y";
 // @ts-expect-error -- does not have types
 import eslintConfigPrettier from "eslint-config-prettier";
@@ -102,7 +100,7 @@ export const configNextJs: ConfigArray = tseslint.config({
 });
 
 export const configReactCompiler: ConfigArray = tseslint.config(
-  reactCompiler.configs.recommended,
+  pluginReactHooks.configs.flat.recommended,
 );
 
 export const configCypress: ConfigArray = tseslint.config({
